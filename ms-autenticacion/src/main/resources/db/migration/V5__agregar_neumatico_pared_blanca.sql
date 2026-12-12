@@ -1,0 +1,2 @@
+INSERT INTO productos (codigo, nombre, descripcion, precio, stock, stock_critico, es_oferta, precio_oferta, imagen_url, img2, img3, categoria_id) VALUES
+('NEU-011', 'Neumático de Pared Blanca 195/65 R15', 'Neumático de turismo con franja blanca en el costado, de estilo clásico y buen agarre. Ideal para autos clásicos y de colección.', 74990, 12, 4, FALSE, NULL, '/img/productos/NEU-011.jpg', NULL, NULL, 5);
