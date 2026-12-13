@@ -1,6 +1,6 @@
 
 INSERT INTO categorias (id, nombre, descripcion, imagen_url) VALUES
-(1, 'Autos', 'Vehículos nuevos y seminuevos listos para ti.', NULL),
+(1, 'Seguridad y Eléctrico', 'Baterías, cargadores, escáneres y seguridad para tu auto.', NULL),
 (2, 'Motor', 'Filtros, bujías, correas y todo para el corazón del auto.', NULL),
 (3, 'Frenos', 'Pastillas, discos y líquidos para frenar con seguridad.', NULL),
 (4, 'Suspensión', 'Amortiguadores, resortes y dirección para un andar firme.', NULL),
@@ -10,10 +10,10 @@ INSERT INTO categorias (id, nombre, descripcion, imagen_url) VALUES
 (8, 'Accesorios', 'Detalles, protección y confort para tu vehículo.', NULL);
 
 INSERT INTO productos (id, codigo, nombre, descripcion, precio, stock, stock_critico, es_oferta, precio_oferta, imagen_url, img2, img3, categoria_id) VALUES
-(1, 'AUT-001', 'Sedán Compacto 1.6 Automático 2021', 'Sedán compacto seminuevo, motor 1.6 con transmisión automática, aire acondicionado, cierre centralizado y mantenciones al día. Ideal para ciudad y viajes.', 8990000, 3, 1, FALSE, NULL, '/img/productos/AUT-001.jpg', NULL, NULL, 1),
-(2, 'AUT-002', 'SUV Familiar 2.0 2020', 'SUV de 5 asientos con motor 2.0, amplio maletero, cámara de retroceso y sensores de estacionamiento. Perfecta para la familia.', 13490000, 2, 1, TRUE, 12990000, '/img/productos/AUT-002.jpg', NULL, NULL, 1),
-(3, 'AUT-003', 'Hatchback Urbano 1.2 Manual 2019', 'Hatchback económico y ágil, motor 1.2 con caja manual. Bajo consumo y fácil de estacionar, ideal para el día a día.', 6490000, 4, 1, FALSE, NULL, '/img/productos/AUT-003.jpg', NULL, NULL, 1),
-(4, 'AUT-004', 'Camioneta Pick-up Diésel 4x4 2022', 'Camioneta doble cabina diésel con tracción 4x4, gran capacidad de carga y remolque. Lista para trabajo y aventura.', 19990000, 2, 1, FALSE, NULL, '/img/productos/AUT-004.jpg', NULL, NULL, 1),
+(1, 'ELE-001', 'Batería Automotriz 12V 60Ah', 'Batería libre de mantención de 12V y 60Ah con alto poder de arranque en frío para autos sedán y hatchback.', 79990, 12, 3, FALSE, NULL, '/img/productos/ACC-003.jpg', NULL, NULL, 1),
+(2, 'ELE-002', 'Escáner Automotriz OBD2 Bluetooth', 'Escáner de diagnóstico OBD2 compatible con celular para leer y borrar códigos de falla del motor en segundos.', 24990, 20, 5, TRUE, 19990, '/img/productos/ACC-006.jpg', NULL, NULL, 1),
+(3, 'ELE-003', 'Cargador Arrancador Portátil 12V', 'Partidor de batería portátil 12V con linterna LED y salidas USB de emergencia para no quedar varado.', 54990, 14, 4, FALSE, NULL, '/img/productos/NEU-009.jpg', NULL, NULL, 1),
+(4, 'ELE-004', 'Kit Cables de Puenteo 600A', 'Cables pasa corriente de 600A con pinzas aisladas de cobre reforzado y bolso de transporte.', 16990, 25, 6, FALSE, NULL, '/img/productos/ACC-009.jpg', NULL, NULL, 1),
 (5, 'MOT-001', 'Filtro de Aceite Alta Eficiencia', 'Filtro de aceite de alta retención de partículas, compatible con la mayoría de motores bencineros. Protege el motor en cada cambio de aceite.', 3490, 60, 15, FALSE, NULL, '/img/productos/MOT-001.jpg', NULL, NULL, 2),
 (6, 'MOT-002', 'Kit de 4 Bujías de Iridio', 'Set de 4 bujías de iridio de larga duración que mejoran el encendido, la eficiencia de combustible y la respuesta del motor.', 28990, 35, 10, TRUE, 24990, '/img/productos/MOT-002.jpg', NULL, NULL, 2),
 (7, 'MOT-003', 'Correa de Distribución con Tensor', 'Kit de correa de distribución con tensor y polea. Reposición recomendada según el kilometraje indicado por el fabricante.', 54990, 18, 5, FALSE, NULL, '/img/productos/MOT-003.jpg', NULL, NULL, 2),
@@ -42,12 +42,12 @@ INSERT INTO productos (id, codigo, nombre, descripcion, precio, stock, stock_cri
 (30, 'ACC-002', 'Set Cubre Asientos Universal', 'Set de cubre asientos universal que protege la tapicería y suma confort en cada viaje.', 39990, 18, 5, TRUE, 32990, '/img/productos/ACC-002.jpg', NULL, NULL, 8),
 (31, 'ACC-003', 'Cargador USB Doble para Auto', 'Cargador de encendedor con dos puertos USB de carga rápida para tu celular y otros dispositivos.', 6990, 60, 15, FALSE, NULL, '/img/productos/ACC-003.jpg', NULL, NULL, 8),
 (32, 'ACC-004', 'Soporte de Celular para Tablero', 'Soporte de celular ajustable para tablero o parabrisas, firme y compatible con distintos tamaños.', 9990, 45, 10, FALSE, NULL, '/img/productos/ACC-004.jpg', NULL, NULL, 8),
-(33, 'AUT-005', 'Sedán Premium 2.0 Turbo 2023', 'Sedán de gama alta con motor 2.0 turbo, transmisión automática, asientos de cuero, pantalla táctil y asistentes de conducción.', 17490000, 2, 1, FALSE, NULL, '/img/productos/AUT-005.jpg', NULL, NULL, 1),
-(34, 'AUT-006', 'SUV Compacto Híbrido 2022', 'SUV compacto con motor híbrido de bajo consumo, cámara de retroceso y amplio espacio interior. Ideal para ciudad y carretera.', 15990000, 2, 1, TRUE, 14990000, '/img/productos/AUT-006.jpg', NULL, NULL, 1),
-(35, 'AUT-007', 'Citycar Eléctrico 2023', 'Auto urbano 100% eléctrico con buena autonomía, carga rápida y cero emisiones. Práctico y silencioso para el día a día.', 14290000, 3, 1, FALSE, NULL, '/img/productos/AUT-007.jpg', NULL, NULL, 1),
-(36, 'AUT-008', 'Station Wagon 1.8 Automático 2020', 'Station wagon espaciosa con motor 1.8 y transmisión automática, gran maletero y excelente confort para viajes largos.', 9990000, 2, 1, FALSE, NULL, '/img/productos/AUT-008.jpg', NULL, NULL, 1),
-(37, 'AUT-009', 'Furgón de Carga Diésel 2021', 'Furgón diésel con gran volumen de carga, puerta lateral corredera y bajo costo de mantención. Ideal para trabajo y reparto.', 12490000, 2, 1, FALSE, NULL, '/img/productos/AUT-009.jpg', NULL, NULL, 1),
-(38, 'AUT-010', 'Camioneta Cabina Simple 4x2 2019', 'Camioneta cabina simple con tolva amplia, motor económico y mantenciones al día. Perfecta para trabajo y campo.', 8490000, 3, 1, FALSE, NULL, '/img/productos/AUT-010.jpg', NULL, NULL, 1),
+(33, 'ELE-005', 'Inversor de Corriente 12V a 220V', 'Inversor de corriente para auto de 300W con toma 220V y puerto USB para cargar notebooks y equipos en viaje.', 34990, 15, 4, FALSE, NULL, '/img/productos/ACC-003.jpg', NULL, NULL, 1),
+(34, 'ELE-006', 'Cámara Dashcam Full HD 1080p', 'Cámara de grabación continua para parabrisas con visión nocturna y sensor de impacto automático.', 49990, 12, 3, TRUE, 42990, '/img/productos/ACC-006.jpg', NULL, NULL, 1),
+(35, 'ELE-007', 'Set de Fusibles Automotrices 120 pzas', 'Caja organizadora con 120 fusibles estándar y mini de distintos amperajes con extractor incluido.', 7990, 40, 10, FALSE, NULL, '/img/productos/ACC-009.jpg', NULL, NULL, 1),
+(36, 'ELE-008', 'Radio Multimedia Pantalla Táctil 7"', 'Radio 2 DIN con pantalla táctil de 7 pulgadas, Bluetooth, USB, entrada de cámara de retroceso y espejo de pantalla.', 89990, 10, 3, FALSE, NULL, '/img/productos/ACC-006.jpg', NULL, NULL, 1),
+(37, 'ELE-009', 'Monitor de Presión de Neumáticos TPMS', 'Kit inalámbrico con 4 sensores externos y pantalla solar para monitorear presión y temperatura en tiempo real.', 36990, 16, 4, FALSE, NULL, '/img/productos/NEU-010.jpg', NULL, NULL, 1),
+(38, 'ELE-010', 'Traba Volante Antirrobo de Acero', 'Barra bloqueadora antirrobo de acero endurecido ajustable con cerradura de seguridad y dos llaves.', 21990, 22, 5, FALSE, NULL, '/img/productos/ACC-009.jpg', NULL, NULL, 1),
 (39, 'NEU-005', 'Neumático 195/55 R15 Deportivo', 'Neumático de perfil bajo con buen agarre en curvas y respuesta precisa en la dirección. Ideal para autos compactos deportivos.', 54990, 28, 8, FALSE, NULL, '/img/productos/NEU-005.jpg', NULL, NULL, 5),
 (40, 'NEU-006', 'Neumático 225/65 R17 SUV', 'Neumático para SUV con dibujo asimétrico, buena adherencia en mojado y baja resistencia a la rodadura.', 89990, 20, 6, TRUE, 79990, '/img/productos/NEU-006.jpg', NULL, NULL, 5),
 (41, 'NEU-007', 'Neumático 265/70 R16 Todo Terreno', 'Neumático todo terreno de tacos profundos y flancos reforzados, para camionetas y recorridos exigentes.', 119990, 16, 4, FALSE, NULL, '/img/productos/NEU-007.jpg', NULL, NULL, 5),

@@ -9,7 +9,7 @@
 		<relativePath/>
 	</parent>
 	<groupId>com.back</groupId>
-	<artifactId>motor-master</artifactId>
+	<artifactId>motorhub</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<packaging>pom</packaging>
 	<name/>

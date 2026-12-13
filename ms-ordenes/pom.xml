@@ -4,13 +4,13 @@
 	<modelVersion>4.0.0</modelVersion>
 	<parent>
 		<groupId>com.back</groupId>
-		<artifactId>motor-master</artifactId>
+		<artifactId>motorhub</artifactId>
 		<version>0.0.1-SNAPSHOT</version>
 		<relativePath>../pom.xml</relativePath>
 	</parent>
 	<artifactId>ms-ordenes</artifactId>
 	<name>ms-ordenes</name>
-	<description>Microservicio de Ordenes para Motor-Master</description>
+	<description>Microservicio de Ordenes para MotorHub</description>
 
 	<dependencies>
 		<dependency>

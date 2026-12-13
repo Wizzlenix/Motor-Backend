@@ -5,12 +5,12 @@
     <modelVersion>4.0.0</modelVersion>
     <parent>
         <groupId>com.back</groupId>
-        <artifactId>motor-master</artifactId>
+        <artifactId>motorhub</artifactId>
         <version>0.0.1-SNAPSHOT</version>
     </parent>
     <artifactId>ms-autenticacion</artifactId>
     <name>ms-autenticacion</name>
-    <description>Authentication and User Management Microservice for Motor-Master</description>
+    <description>Authentication and User Management Microservice for MotorHub</description>
 
     <dependencies>
         <dependency>

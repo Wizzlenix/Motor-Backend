@@ -5,35 +5,35 @@
             "type": "java",
             "name": "Spring Boot - Auth Service (8081)",
             "request": "launch",
-            "mainClass": "com.back.retro_vlt.AuthServiceApplication",
+            "mainClass": "com.back.motorhub.AuthServiceApplication",
             "projectName": "ms-autenticacion"
         },
         {
             "type": "java",
             "name": "Spring Boot - Catalog Service (8082)",
             "request": "launch",
-            "mainClass": "com.back.retro_vlt.CatalogServiceApplication",
+            "mainClass": "com.back.motorhub.CatalogServiceApplication",
             "projectName": "ms-catalogo"
         },
         {
             "type": "java",
             "name": "Spring Boot - Order Service (8083)",
             "request": "launch",
-            "mainClass": "com.back.retro_vlt.OrderServiceApplication",
+            "mainClass": "com.back.motorhub.OrderServiceApplication",
             "projectName": "ms-ordenes"
         },
         {
             "type": "java",
             "name": "Spring Boot - Admin Service (8084)",
             "request": "launch",
-            "mainClass": "com.back.retro_vlt.AdminServiceApplication",
+            "mainClass": "com.back.motorhub.AdminServiceApplication",
             "projectName": "ms-administracion"
         },
         {
             "type": "java",
             "name": "Spring Boot - Contact Service (8085)",
             "request": "launch",
-            "mainClass": "com.back.retro_vlt.contact.ContactServiceApplication",
+            "mainClass": "com.back.motorhub.contact.ContactServiceApplication",
             "projectName": "ms-contacto"
         },
         {
@@ -41,7 +41,7 @@
             "name": "Spring Boot-AdminServiceApplication<com.back-ms-administracion>",
             "request": "launch",
             "cwd": "${workspaceFolder}",
-            "mainClass": "com.back.retro_vlt.AdminServiceApplication",
+            "mainClass": "com.back.motorhub.AdminServiceApplication",
             "projectName": "com.back-ms-administracion",
             "args": "",
             "envFile": "${workspaceFolder}/.env"
@@ -51,7 +51,7 @@
             "name": "Spring Boot-AuthServiceApplication<com.back-ms-autenticacion>",
             "request": "launch",
             "cwd": "${workspaceFolder}",
-            "mainClass": "com.back.retro_vlt.AuthServiceApplication",
+            "mainClass": "com.back.motorhub.AuthServiceApplication",
             "projectName": "com.back-ms-autenticacion",
             "args": "",
             "envFile": "${workspaceFolder}/.env"
@@ -61,7 +61,7 @@
             "name": "Spring Boot-CatalogServiceApplication<com.back-ms-catalogo>",
             "request": "launch",
             "cwd": "${workspaceFolder}",
-            "mainClass": "com.back.retro_vlt.CatalogServiceApplication",
+            "mainClass": "com.back.motorhub.CatalogServiceApplication",
             "projectName": "com.back-ms-catalogo",
             "args": "",
             "envFile": "${workspaceFolder}/.env"
@@ -71,7 +71,7 @@
             "name": "Spring Boot-ContactServiceApplication<com.back-ms-contacto>",
             "request": "launch",
             "cwd": "${workspaceFolder}",
-            "mainClass": "com.back.retro_vlt.contact.ContactServiceApplication",
+            "mainClass": "com.back.motorhub.contact.ContactServiceApplication",
             "projectName": "com.back-ms-contacto",
             "args": "",
             "envFile": "${workspaceFolder}/.env"
@@ -81,7 +81,7 @@
             "name": "Spring Boot-OrderServiceApplication<com.back-ms-ordenes>",
             "request": "launch",
             "cwd": "${workspaceFolder}",
-            "mainClass": "com.back.retro_vlt.OrderServiceApplication",
+            "mainClass": "com.back.motorhub.OrderServiceApplication",
             "projectName": "com.back-ms-ordenes",
             "args": "",
             "envFile": "${workspaceFolder}/.env"
