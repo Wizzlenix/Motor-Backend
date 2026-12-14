@@ -36,6 +36,25 @@ public class BlogService {
         return blogRepository.save(blog);
     }
 
+    public Blog actualizar(Long id, Blog datos) {
+        Blog existente = obtenerPorId(id);
+        if (existente == null) {
+            return null;
+        }
+        validar(datos);
+        existente.setTitulo(datos.getTitulo().trim());
+        existente.setContenido(datos.getContenido().trim());
+        if (datos.getFechaPublicacion() != null) {
+            existente.setFechaPublicacion(datos.getFechaPublicacion());
+        }
+        if (datos.getAutor() != null && !datos.getAutor().isBlank()) {
+            existente.setAutor(datos.getAutor().trim());
+        }
+        String imagen = datos.getImagenUrl();
+        existente.setImagenUrl(imagen == null || imagen.isBlank() ? null : imagen.trim());
+        return blogRepository.save(existente);
+    }
+
     public void eliminar(Long id) {
         blogRepository.deleteById(id);
     }

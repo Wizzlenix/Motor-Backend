@@ -55,6 +55,29 @@ class BlogServiceTest {
     }
 
     @Test
+    void actualizaUnBlogExistente() {
+        Blog existente = blog("Antiguo", "Texto antiguo");
+        existente.setId(5L);
+        existente.setAutor("Ana");
+        when(blogRepository.findById(5L)).thenReturn(java.util.Optional.of(existente));
+        when(blogRepository.save(any(Blog.class))).thenAnswer(inv -> inv.getArgument(0));
+
+        Blog actualizado = blogService.actualizar(5L, blog(" Nuevo ", " Texto nuevo "));
+
+        assertEquals(5L, actualizado.getId());
+        assertEquals("Nuevo", actualizado.getTitulo());
+        assertEquals("Texto nuevo", actualizado.getContenido());
+        assertEquals("Ana", actualizado.getAutor());
+    }
+
+    @Test
+    void noActualizaUnBlogInexistente() {
+        when(blogRepository.findById(99L)).thenReturn(java.util.Optional.empty());
+        assertNull(blogService.actualizar(99L, blog("Título", "Contenido")));
+        verify(blogRepository, never()).save(any());
+    }
+
+    @Test
     void eliminaBlogPorId() {
         blogService.eliminar(5L);
         verify(blogRepository).deleteById(5L);

@@ -20,7 +20,7 @@ import java.util.Map;
 
 @RestController
 @RequestMapping("/api/v1/admin/blogs")
-@Tag(name = "Admin - Blogs", description = "Creación y eliminación de artículos del blog para administradores")
+@Tag(name = "Admin - Blogs", description = "Creación, edición y eliminación de artículos del blog para administradores")
 public class AdminBlogController {
 
     @Autowired
@@ -43,6 +43,18 @@ public class AdminBlogController {
             @org.springframework.web.bind.annotation.RequestBody Blog blog) {
         Blog nuevo = blogService.guardar(blog);
         return ResponseEntity.status(HttpStatus.CREATED).body(nuevo);
+    }
+
+    @PutMapping("/{id}")
+    @Operation(summary = "Editar entrada de blog por ID (UPDATE)", description = "Actualiza un artículo existente del blog.")
+    public ResponseEntity<Blog> actualizar(
+            @PathVariable Long id,
+            @org.springframework.web.bind.annotation.RequestBody Blog blog) {
+        Blog actualizado = blogService.actualizar(id, blog);
+        if (actualizado == null) {
+            return ResponseEntity.notFound().build();
+        }
+        return ResponseEntity.ok(actualizado);
     }
 
     @DeleteMapping("/{id}")

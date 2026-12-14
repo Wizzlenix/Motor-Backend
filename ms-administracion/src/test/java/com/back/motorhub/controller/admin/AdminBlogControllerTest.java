@@ -38,6 +38,26 @@ class AdminBlogControllerTest {
     }
 
     @Test
+    void testActualizarBlogRetorna200() {
+        Blog datos = new Blog(null, "Nuevo", "Contenido", null, null, null);
+        Blog guardado = new Blog(5L, "Nuevo", "Contenido", LocalDate.of(2026, 12, 13), "Equipo MotorHub", null);
+        when(blogService.actualizar(5L, datos)).thenReturn(guardado);
+
+        ResponseEntity<Blog> response = controller.actualizar(5L, datos);
+
+        assertEquals(200, response.getStatusCode().value());
+        assertSame(guardado, response.getBody());
+    }
+
+    @Test
+    void testActualizarBlogInexistenteRetorna404() {
+        Blog datos = new Blog(null, "Nuevo", "Contenido", null, null, null);
+        when(blogService.actualizar(99L, datos)).thenReturn(null);
+
+        assertEquals(404, controller.actualizar(99L, datos).getStatusCode().value());
+    }
+
+    @Test
     void testEliminarBlogExistenteRetorna200() {
         Blog existente = new Blog(5L, "Título", "Contenido", LocalDate.of(2026, 12, 13), "Equipo MotorHub", null);
         when(blogService.obtenerPorId(5L)).thenReturn(existente);
